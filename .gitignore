@@ -1,0 +1,46 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Large datasets (kept locally, not pushed to GitHub due to file size limits)
+sba_loans_*.csv
+preprocessed_*.csv
+Project2.csv
+*.csv.gz
+*.csv.zip
+!sample_*.csv
+
+# Intermediate / Generated Prediction outputs
+*_predictions.csv
+loan_predictions_results.csv
+test_out.csv
+
+# Logs
+*.log
